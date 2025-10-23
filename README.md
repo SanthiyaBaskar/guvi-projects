@@ -1,4 +1,4 @@
-# 🐍 GUVI Projects – Batch 2  
+# 🐍 GUVI Projects 
 
 > A collection of 4 Python-based projects completed as part of **GUVI assignments and learning modules**.  
 > Each project focuses on data analysis, machine learning, or building interactive web apps using **Streamlit** and **Python**.
