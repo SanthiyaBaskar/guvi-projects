@@ -12,7 +12,9 @@
 | **FoodFinder** | Swiggy’s Restaurant Recommendation System using Streamlit. Helps users find restaurants based on preferences and ratings. | Python, Streamlit, Pandas, Scikit-learn | [🔗 View Repo](https://github.com/SanthiyaBaskar/FoodFinder) |
 | **NutriClass-Food-Classification** | Machine Learning model to classify food items based on nutritional value. | Python, Jupyter Notebook, TensorFlow | [🔗 View Repo](https://github.com/SanthiyaBaskar/NutriClass-Food-Classification) |
 | **niftyscope** | Stock Market Analysis tool that predicts and visualizes NIFTY index trends using real-time data. | Python, Plotly, Pandas, Matplotlib | [🔗 View Repo](https://github.com/SanthiyaBaskar/niftyscope) |
-| **cqms-streamlit (GUVI Assignment 1)** | Streamlit-based project that demonstrates Customer Querry. | Python, Streamlit | [🔗 View Repo](https://github.com/SanthiyaBaskar/cqms-streamlit) |
+| **cqms-streamlit (GUVI Assignment 1)** | Streamlit-based project that demonstrates Customer Query Management System. | Python, Streamlit | [🔗 View Repo](https://github.com/SanthiyaBaskar/cqms-streamlit) |
+| **Multiclass-Fish-Image-Classification (FishVision)** | Deep learning web app that identifies fish species using fine-tuned MobileNetV2 and displays top-3 predictions with confidence scores. | Python, TensorFlow, Streamlit, Keras | [🔗 View Repo](https://github.com/SanthiyaBaskar/Multiclass-Fish-Image-Classification) |
+
 
 ---
 
